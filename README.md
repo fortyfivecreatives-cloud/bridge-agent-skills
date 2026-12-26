@@ -75,6 +75,16 @@ Each skill is plain Markdown with YAML frontmatter (`name`, `description`), a wo
 | [Photography Direction](skills/photography-direction/SKILL.md) | Direct product and brand photography: shot lists, lighting, composition and authenticity. |
 | [Illustration Direction](skills/illustration-direction/SKILL.md) | Direct illustration style, spot art and empty-state imagery consistent with brand and UI. |
 
+## Accessibility guidelines
+
+Reference: [docs/accessibility-guidelines.md](docs/accessibility-guidelines.md) — WCAG 2.2, Google Material/Android and Apple guidance summary.
+
+| Skill | Use it when |
+|---|---|
+| [Wcag 2 2 Audit](skills/wcag-2-2-audit/SKILL.md) | Audit web and app interfaces against WCAG 2.2 Level A and AA, criterion by criterion, with evidence and fixes. |
+| [Google Material Accessibility](skills/google-material-accessibility/SKILL.md) | Apply Google Material Design 3 and Android accessibility guidance: contrast, targets, labels, TalkBack and Switch Access. |
+| [Accessibility Testing](skills/accessibility-testing/SKILL.md) | Test accessibility with keyboard, screen readers, zoom and automated tools, and report reproducible findings. |
+
 ## Validate
 
 ```bash
