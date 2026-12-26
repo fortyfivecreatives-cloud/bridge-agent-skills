@@ -85,6 +85,24 @@ Reference: [docs/accessibility-guidelines.md](docs/accessibility-guidelines.md) 
 | [Google Material Accessibility](skills/google-material-accessibility/SKILL.md) | Apply Google Material Design 3 and Android accessibility guidance: contrast, targets, labels, TalkBack and Switch Access. |
 | [Accessibility Testing](skills/accessibility-testing/SKILL.md) | Test accessibility with keyboard, screen readers, zoom and automated tools, and report reproducible findings. |
 
+## Install
+
+Clone and copy the skills you need into your agent's skills folder:
+
+```bash
+git clone https://github.com/fortyfivecreatives-cloud/bridge-agent-skills.git
+cp -r bridge-agent-skills/skills/wcag-2-2-audit ~/.your-agent/skills/
+```
+
+Works with any agent that reads `SKILL.md` files (Claude, Codex and similar). Each skill is self-contained: workflow, checklist, output format, failure modes.
+
+## Examples
+
+- [UX heuristic audit](examples/ux-heuristic-audit-example.md)
+- [WCAG 2.2 audit](examples/wcag-audit-example.md)
+- [Mobile app design review](examples/mobile-app-design-example.md)
+- [Landing page review](examples/landing-page-example.md)
+
 ## Validate
 
 ```bash
