@@ -16,12 +16,17 @@ description: Apply Google Material Design 3 and Android accessibility guidance: 
 - Focus indicator visible for keyboard/switch users; focus lands predictably when menus/dialogs open
 - Test with TalkBack, Switch Access and Accessibility Scanner; check Play pre-launch accessibility report
 
-## Method
+## Workflow
 1. Check colour roles pairings (on-surface on surface, on-primary on primary) in light and dark themes.
 2. Measure every interactive target; expand padding before enlarging visuals.
 3. Write labels as actions: 'Add to favourites', not 'heart icon'.
 4. Run TalkBack through the main task end to end; then Switch Access.
 5. Fix scanner findings, retest, record remaining exceptions with reasons.
+
+## Checklist
+- [ ] Contrast, target size, focus, labels and error handling verified
+- [ ] Keyboard and screen-reader task completion verified
+- [ ] Findings mapped to criteria with exact fixes
 
 ## Output format
 Verdict, findings ranked blocker/major/minor mapped to criteria, exact fixes, retest plan.

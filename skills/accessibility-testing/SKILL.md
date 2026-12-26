@@ -5,7 +5,7 @@ description: Test accessibility with keyboard, screen readers, zoom and automate
 
 # Accessibility Testing
 
-## Test matrix
+## Workflow
 - Automated: axe-core/Lighthouse (web), Accessibility Scanner (Android), Xcode Accessibility Audit (iOS)
 - Keyboard only: Tab order, Shift+Tab, Enter/Space, Esc, arrow keys in composite widgets
 - Screen readers: VoiceOver (iOS/macOS), TalkBack (Android), NVDA/JAWS (Windows)
@@ -15,6 +15,11 @@ description: Test accessibility with keyboard, screen readers, zoom and automate
 
 ## Reporting
 Each finding: criterion (WCAG number), severity, steps to reproduce, expected vs actual, screenshot/recording, exact fix. Separate blockers (task impossible) from friction.
+
+## Checklist
+- [ ] Contrast, target size, focus, labels and error handling verified
+- [ ] Keyboard and screen-reader task completion verified
+- [ ] Findings mapped to criteria with exact fixes
 
 ## Output format
 Verdict, findings ranked blocker/major/minor mapped to criteria, exact fixes, retest plan.

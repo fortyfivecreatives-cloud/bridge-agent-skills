@@ -23,12 +23,17 @@ description: Audit web and app interfaces against WCAG 2.2 Level A and AA, crite
 - Language of page and parts declared (3.1.1, 3.1.2); headings/labels descriptive (2.4.6)
 - Status messages announced without moving focus (4.1.3); name/role/value correct for custom controls (4.1.2)
 
-## Method
+## Workflow
 1. Automated scan first (axe/Lighthouse) — catches only a minority; never stop there.
 2. Keyboard-only pass: every action reachable, visible focus, no traps, skip links work.
 3. Screen-reader pass (VoiceOver/NVDA/TalkBack): names, roles, order, announcements.
 4. Zoom 200-400%, text-spacing override, reduced motion, forced colours.
 5. Report per criterion: pass/fail, level, evidence (screenshot/step), exact fix, owner.
+
+## Checklist
+- [ ] Contrast, target size, focus, labels and error handling verified
+- [ ] Keyboard and screen-reader task completion verified
+- [ ] Findings mapped to criteria with exact fixes
 
 ## Output format
 Verdict, findings ranked blocker/major/minor mapped to criteria, exact fixes, retest plan.
